@@ -8,9 +8,14 @@ AI coding assistant with persistent memory, powered by GitHub Copilot.
 ![Copilot Required](https://img.shields.io/badge/Copilot-Required-orange?logo=github)
 ![License](https://img.shields.io/badge/License-Apache--2.0-green)
 
+
 ---
 
+
+
 CoClaw adds a persistent memory layer to GitHub Copilot through the VS Code Language Model API. It stores and recalls relevant context across sessions, injects that context into future prompts, and can also run remotely through Telegram with full tool access.
+
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/gdhanush27/co-claw)
 
 ## Features
 
